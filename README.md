@@ -23,7 +23,7 @@ A chatbot that runs **entirely on your own computer**. Upload a PDF or TXT file 
 If you already have **Git, Python 3.12 (or [`uv`](https://docs.astral.sh/uv/)) and [Ollama](https://ollama.com)** installed, these commands are everything you need. New to this? Use the [full setup guide](#full-setup-guide-step-by-step) below.
 
 ```bash
-git clone <repository-url> Chatbot && cd Chatbot
+git clone https://github.com/venkatasainagalla/Chatbot Chatbot && cd Chatbot
 
 uv venv --python 3.12 venv && source venv/bin/activate
 uv pip install torch --index-url https://download.pytorch.org/whl/cpu   # CPU-only PyTorch FIRST
@@ -66,11 +66,11 @@ python3 --version        # 3.12.x if you plan to use plain venv instead of uv
 ### Step 1. Get the code
 
 ```bash
-git clone <repository-url> Chatbot
+git clone https://github.com/venkatasainagalla/Chatbot Chatbot
 cd Chatbot
 ```
 
-Replace `<repository-url>` with the address of this repository. All the following commands are run from inside the `Chatbot` folder.
+All the following commands are run from inside the `Chatbot` folder.
 
 ### Step 2. Install Ollama and download the model
 
@@ -515,3 +515,9 @@ To try the **real** model on a sample text (Ollama must be running):
 ```bash
 python scripts/try_rag.py
 ```
+
+---
+
+## License
+
+This project is released under the [MIT License](LICENSE).
